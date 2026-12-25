@@ -1,0 +1,14 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["github>joshka/renovate-config"],
+  "constraints": {
+    "ghActionsLock": "v0.5.1"
+  },
+  "packageRules": [
+    {
+      "matchManagers": ["cargo", "npm"],
+      "matchUpdateTypes": ["major"],
+      "minimumReleaseAge": "30 days"
+    }
+  ]
+}

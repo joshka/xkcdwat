@@ -51,8 +51,8 @@ Cloudflare Workers Builds deploys pushes to `main` after the repository is conne
 independently of GitHub Actions, so require Format and Verify on pull requests before merging if
 those checks must gate deployment.
 
-Dependabot checks Cargo, npm, and GitHub Actions dependencies weekly. Routine version updates have
-a seven-day cooldown; npm and Cargo major releases have a 30-day cooldown. Security updates are
+Renovate updates Cargo, npm, and GitHub Actions dependencies. Routine version updates have a
+seven-day cooldown; npm and Cargo major releases have a 30-day cooldown. Security updates are
 unaffected.
 
 ## Deployment
